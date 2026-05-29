@@ -1,0 +1,209 @@
+.post-card {
+  width: 100%;
+  max-width: 470px;
+
+  margin: 0 auto 24px;
+
+  background: white;
+
+   
+
+  overflow: hidden;
+}
+
+/* HEADER */
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 4px;
+}
+
+.post-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-avatar {
+  width: 38px;
+  height: 38px;
+
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-user-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-username {
+  font-size: 14px;
+  font-weight: 600;
+  color: black;
+}
+
+.post-location {
+  font-size: 12px;
+  color: #737373;
+  margin-top: 2px;
+}
+
+.post-more {
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* IMAGE */
+.post-image{
+   width: 100%;
+
+   max-height: 750px;
+
+   object-fit: cover;
+
+   border-radius: 4px;
+}
+/* ACTIONS */
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 4px 8px;
+}
+
+.post-actions-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.post-icon {
+  cursor: pointer;
+  color: black;
+}
+
+/* CONTENT */
+
+.post-content {
+  padding: 0 4px 16px;
+
+  text-align: left;
+}
+
+.post-likes {
+  font-size: 14px;
+  font-weight: 600;
+
+  margin-bottom: 8px;
+
+  color: black;
+
+  text-align: left;
+}
+
+.post-caption {
+  font-size: 14px;
+  line-height: 1.5;
+
+  margin-bottom: 6px;
+
+  color: black;
+
+  text-align: left;
+}
+
+.post-time {
+  font-size: 12px;
+  color: #737373;
+
+  text-align: left;
+}
+
+.post-header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.follow-btn {
+  background: #0095f6;
+  color: white;
+
+  border: none;
+  outline: none;
+
+  padding: 7px 16px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.follow-btn:hover {
+  opacity: 0.9;
+}
+
+.following {
+  background: #262626;
+  color: white;
+}
+
+.post-more{
+   position: relative;
+}
+
+.more-btn{
+   background: none;
+   border: none;
+
+   font-size: 20px;
+   font-weight: bold;
+
+   cursor: pointer;
+}
+
+.post-menu{
+   position: absolute;
+
+   top: 30px;
+   right: 0;
+
+   width: 180px;
+
+   background: white;
+
+   border: 1px solid #dbdbdb;
+   border-radius: 12px;
+
+   box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+
+   z-index: 100;
+}
+
+.post-menu p{
+   padding: 14px;
+   margin: 0;
+
+   text-align: center;
+
+   cursor: pointer;
+
+   border-bottom: 1px solid #efefef;
+}
+
+.post-menu p:hover{
+   background: #fafafa;
+}
+

@@ -1,0 +1,70 @@
+.profile-page {
+  max-width: 630px;
+  margin: 0 auto;
+  margin-left: 220px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+.profile-header {
+  display: flex;
+  gap: 80px;
+  padding: 40px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.profile-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-top-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-username {
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.edit-profile-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-stats {
+  display: flex;
+  gap: 40px;
+  font-size: 16px;
+}
+
+.profile-bio h4 {
+  margin-bottom: 6px;
+}
+
+.profile-bio p {
+  margin: 3px 0;
+}

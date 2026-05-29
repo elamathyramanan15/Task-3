@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f7;
+  --bg-tertiary: #ffffff;
+  --bg-hover: #f0f0f0;
+  --text-primary: #000000;
+  --text-secondary: #6b7280;
+  --border-color: #dbdbdb;
+  --button-bg: #f3f4f6;
+  --icon-color: #000000;
+  --sidebar-bg: #ffffff;
+}
+
+.dark {
+  --bg-primary: #000000;
+  --bg-secondary: #1c1c1c;
+  --bg-tertiary: #262626;
+  --bg-hover: #2a2a2a;
+  --text-primary: #ffffff;
+  --text-secondary: #a8a8a8;
+  --border-color: #363636;
+  --button-bg: #363636;
+  --icon-color: #ffffff;
+  --sidebar-bg: #000000;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.bg-primary { background-color: var(--bg-primary) !important; }
+.bg-secondary { background-color: var(--bg-secondary) !important; }
+.bg-tertiary { background-color: var(--bg-tertiary) !important; }
+.bg-hover { background-color: var(--bg-hover) !important; }
+.text-primary { color: var(--text-primary) !important; }
+.text-secondary { color: var(--text-secondary) !important; }
+.border-color { border-color: var(--border-color) !important; }
+.btn-theme { background-color: var(--button-bg) !important; color: var(--text-primary) !important; }
+.sidebar-bg { background-color: var(--sidebar-bg) !important; }
+.hover\:bg-hover:hover { background-color: var(--bg-hover) !important; }
+
+.dark .bg-white,
+.dark .bg-[#ffffff] {
+  background-color: var(--bg-secondary) !important;
+}
+
+.dark .bg-[#efefef],
+.dark .bg-[#f2f2f2],
+.dark .bg-gray-100,
+.dark .bg-gray-50 {
+  background-color: var(--bg-tertiary) !important;
+}
+
+.dark .text-black,
+.dark .text-gray-900,
+.dark .text-gray-800,
+.dark .text-[#262626] {
+  color: var(--text-primary) !important;
+}
+
+.dark .text-[#8e8e8e],
+.dark .text-[#666666],
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: var(--text-secondary) !important;
+}
+
+.dark .border-[#dbdbdb],
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-300,
+.dark .border-gray-400,
+.dark .border-gray-500 {
+  border-color: var(--border-color) !important;
+}
+
+.dark .hover\:bg-gray-100:hover,
+.dark .hover\:bg-gray-50:hover,
+.dark .hover\:bg-[#fafafa]:hover,
+.dark .hover\:bg-white:hover {
+  background-color: var(--bg-hover) !important;
+}
+
+.dark .text-[#262626] {
+  color: var(--text-secondary) !important;
+}
+
+.dark .shadow-xl,
+.dark .shadow-2xl {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4) !important;
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUpFade 180ms ease-out forwards;
+}
+/* Hide scrollbar but keep scrollability */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
